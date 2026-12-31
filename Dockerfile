@@ -6,6 +6,7 @@ COPY package.json ./
 RUN npm install --omit=dev
 
 COPY app.js ./
+COPY index.html ./
 
 EXPOSE 3000
 
